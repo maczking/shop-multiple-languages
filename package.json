@@ -1,0 +1,26 @@
+{
+  "name": "shop-multiple-languages",
+  "version": "1.0.0",
+  "description": "multiple sales channels shop",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maczking/shop-multiple-languages.git"
+  },
+  "keywords": [
+    "cypress",
+    "shop"
+  ],
+  "author": "Inga Mączka",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/maczking/shop-multiple-languages/issues"
+  },
+  "homepage": "https://github.com/maczking/shop-multiple-languages#readme",
+  "devDependencies": {
+    "cypress": "^15.12.0"
+  }
+}
